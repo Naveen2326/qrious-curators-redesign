@@ -2,12 +2,15 @@
 import {
   ArrowUpRight,
   Mail,
-  MessageCircle
+  MessageCircle,
+  Send
 } from "lucide-react";
 
 import "../styles/contact.css";
 
 function Contact() {
+  const whatsappNumber = "91XXXXXXXXXX";
+
   return (
     <section className="contact section" id="contact">
       <div className="container">
@@ -26,7 +29,9 @@ function Contact() {
         <div className="contact-content">
 
           <div className="contact-heading">
-            <p className="contact-eyebrow">YOUR NEXT BIG IDEA STARTS HERE.</p>
+            <p className="contact-eyebrow">
+              YOUR NEXT BIG IDEA STARTS HERE.
+            </p>
 
             <h2>
               Have a good idea?
@@ -52,8 +57,16 @@ function Contact() {
             </div>
 
             <div className="contact-actions">
-              <a href="mailto:hello@qriouscurators.com" className="contact-button">
-                Start a conversation
+
+              <a
+                href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+                  "Hello Qrious Curators, I want to discuss a project."
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="contact-button"
+              >
+                Let's Talk on WhatsApp
                 <ArrowUpRight size={21} />
               </a>
 
@@ -62,10 +75,18 @@ function Contact() {
                 className="contact-email"
               >
                 <Mail size={15} />
-                hello@qriouscurators.com
+                Send us an Email
               </a>
-            </div>
 
+              <a
+                href="mailto:hello@qriouscurators.com?subject=Project%20Enquiry"
+                className="contact-email"
+              >
+                <Send size={15} />
+                Send a Message
+              </a>
+
+            </div>
           </div>
         </div>
 
