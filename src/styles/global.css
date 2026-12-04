@@ -1,0 +1,47 @@
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(
+    var(--container-width),
+    calc(100% - var(--page-padding) * 2)
+  );
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: var(--section-space);
+}
+
+.section-label {
+  color: var(--color-accent);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.muted-text {
+  color: var(--color-muted);
+}
+
+.accent-text {
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-space: 75px;
+    --page-padding: 5%;
+  }
+}

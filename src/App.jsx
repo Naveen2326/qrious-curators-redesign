@@ -1,0 +1,29 @@
+import Navbar from "./components/Navbar";
+import Hero from "./sections/Hero";
+import About from "./sections/About";
+import Services from "./sections/Services";
+import Portfolio from "./sections/Portfolio";
+import Process from "./sections/Process";
+import Contact from "./sections/Contact";
+import Footer from "./components/Footer";
+
+function App() {
+  return (
+    <>
+      <Navbar />
+
+      <main>
+        <Hero />
+        <About />
+        <Services />
+        <Portfolio />
+        <Process />
+        <Contact />
+      </main>
+
+      <Footer />
+    </>
+  );
+}
+
+export default App;

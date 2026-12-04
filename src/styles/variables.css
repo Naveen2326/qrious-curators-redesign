@@ -1,0 +1,16 @@
+:root {
+  --color-bg: #11120f;
+  --color-surface: #1b1c18;
+  --color-text: #f4f2e9;
+  --color-muted: #a4a49a;
+  --color-accent: #c7f36b;
+  --color-border: rgba(244, 242, 233, 0.16);
+
+  --font-main: Arial, Helvetica, sans-serif;
+
+  --container-width: 1240px;
+  --page-padding: 6%;
+  --section-space: 110px;
+
+  --transition: 0.3s ease;
+}
