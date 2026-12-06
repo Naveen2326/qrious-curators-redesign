@@ -63,7 +63,7 @@ function Footer() {
             INDEPENDENT THINKING. CREATIVE POSSIBILITIES.
           </p>
 
-          <p>Made with curiosity <span>✳</span></p>
+          <p>Made with Qrious Curators<span>✳</span></p>
         </div>
 
       </div>
